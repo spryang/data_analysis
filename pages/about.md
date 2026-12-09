@@ -6,9 +6,11 @@ permalink: /about
 
 # Chao's Portfolio 
 
-Hi, I’m Chao Yang! I'm currently transitioning my career from hands-on entrepreneurial ventures into the world of international marketing and data analytics. After years of managing high-end jewellery projects and marketing campaigns, I refined my skills through a Pre-Master’s program to sharpen my academic English and critical thinking. I then completed a Data Analytics certificate, building a strong foundation in statistics and quantitative methods.
+Hi, I'm Chao Yang! I'm transitioning from entrepreneurship into academia. After years of managing high-end jewellery projects and marketing campaigns, I completed an MA in Luxury Brand Management and an MSc in International Marketing, which gave me a solid grounding in marketing theory and research methods. I then earned a Professional Certificate in Data Analytics from Imperial Executive Education, strengthening my skills in statistics, machine learning, and Python.
 
-Now, as I pursue my MSc in International Marketing at King’s College London, I’m merging creativity and digital innovation with data-driven insights. Outside of work, you’ll often find me behind a Leica camera, capturing moments on 35mm film. Thanks for visiting!
+My work brings together creativity, marketing management, and data-driven insight. I'm particularly interested in how AI shapes consumer trust in service encounters, the focus of my award-winning master's dissertation.
+
+Outside of work, you'll often find me behind a Leica camera, capturing moments on 35mm film. Thanks for visiting!
 
 <img width="295" alt="Picture1" src="https://github.com/user-attachments/assets/eed45407-7005-47ad-8967-e72bd3ec18cb" />
 
