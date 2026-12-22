@@ -6,7 +6,7 @@ permalink: /about
 
 # Chao's Portfolio 
 
-Hi, I'm Chao Yang! I'm transitioning from entrepreneurship into academia. After years of managing high-end jewellery projects and marketing campaigns, I completed an MA in Luxury Brand Management and an MSc in International Marketing, which gave me a solid grounding in marketing theory and research methods. I also earned a Professional Certificate in Data Analytics, strengthening my skills in statistics, machine learning, and Python.
+Hi, I'm Chao Yang! After years of managing high-end jewellery projects and marketing campaigns, I completed an MA in Luxury Brand Management and an MSc in International Marketing, which gave me a solid grounding in marketing theory and research methods. I also earned a Professional Certificate in Data Analytics, strengthening my skills in statistics, machine learning, and Python.
 
 My work brings together creativity, marketing management, and data-driven insight. I'm particularly interested in how AI shapes consumer trust in service encounters, the focus of my award-winning master's dissertation.
 
